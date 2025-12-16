@@ -1,0 +1,28 @@
+<p>Dodaj nową osobę!</p>
+
+<form>
+
+  <label>Imię:</label>
+  <input type="text" [(ngModel)]="person.firstName" name="firstName">
+
+  <label>Nazwisko:</label>
+  <input type="text" [(ngModel)]="person.familyName" name="familyName">
+
+  <label>Wiek:</label>
+  <input type="text" [(ngModel)]="person.age" name="age">
+
+  <h3>Adres</h3>
+  <label>Miasto:</label>
+  <input type="text" [(ngModel)]="person.address.city" name="city">
+
+  <label>Ulica:</label>
+  <input type="text" [(ngModel)]="person.address.street" name="street">
+
+  <label>Kod Pocztowy:</label>
+  <input type="text" [(ngModel)]="person.address.postCode" name="postCode">
+
+  <br><br>
+
+  <button type="button" (click)="save()">Zapisz</button>
+
+</form>

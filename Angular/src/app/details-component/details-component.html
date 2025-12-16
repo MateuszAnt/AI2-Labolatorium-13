@@ -1,0 +1,18 @@
+<h2>Szczegóły osoby</h2>
+
+@if (person; as p) {
+  <div>
+    <p>Imie: {{p.firstName}}</p>
+    <p>Nazwisko: {{p.familyName}}</p>
+    <p>Wiek: {{p.age}}</p>
+
+    <h3>Adres</h3>
+
+    <p>Miasto: {{p.address.city}}</p>
+    <p>Ulica: {{p.address.street}}</p>
+    <p>Kod Pocztowy: {{p.address.postCode}}</p>
+
+    <br>
+    <button routerLink="/">Powrót</button>
+  </div>
+}
